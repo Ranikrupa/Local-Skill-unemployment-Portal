@@ -52,3 +52,30 @@ IMPORTANT
   add email verification/password reset, validate uploads if added, add CSRF
   protection, HTTPS, rate limiting, and company verification.
 - Do not commit real user data or passwords to a public repository.
+PROJECT WORKFLOW
+
+1. Student Registration
+- Students register using their personal details.
+- Students log in to browse available opportunities.
+
+2. Company Registration
+- Companies register on the portal.
+- Companies can post jobs, internships and training programs.
+
+3. Search Opportunities
+- Students can search opportunities by skills.
+- Students can view job and training details.
+
+4. Apply for Opportunities
+- Students submit applications.
+- Application details are stored in the database.
+
+5. Manage Applications
+- Students can view their submitted applications.
+- Companies can view applications received.
+
+PROJECT OBJECTIVE
+
+The main objective is to connect students and job seekers
+with local companies and training providers through a
+simple employment information platform.
