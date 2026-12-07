@@ -37,7 +37,41 @@ FIRST TEST
 2. Log out.
 3. Register a second account as Company / Training provider.
 4. Login as company and select Post opportunity.
-5. Publish a Job, Internship or Training.
+5. Publish a Job, Internship or Training.## PROJECT WORKFLOW
+
+The Local Skill Development and Employment Information Portal connects students and job seekers with companies and training providers.
+
+### 1. Student / Job Seeker
+- Register using personal details.
+- Login to the portal.
+- Browse available jobs, internships and training programs.
+- Search and filter opportunities based on skills.
+- View opportunity details and apply.
+- Track submitted applications through the student dashboard.
+
+### 2. Company / Training Provider
+- Register as a company or training provider.
+- Login to the portal.
+- Access the company dashboard.
+- Post new job opportunities, internships and training programs.
+- Specify required skills and eligibility criteria.
+- View applications submitted by students.
+
+### 3. Application Process
+- Students select an opportunity.
+- Students submit their application.
+- Application details are stored in the database.
+- Companies can view applicants through their dashboard.
+
+### 4. System Workflow
+
+Registration → Login → Dashboard → Browse / Post Opportunities → Apply → Manage Applications
+
+### 5. Main Objective
+
+The main objective of this project is to provide a simple and accessible platform where students can discover local employment opportunities, improve their skills and connect with potential employers.
+
+This portal helps reduce the gap between job seekers and companies by bringing employment and training information into one platform.
 6. Log out and login as student; open the listing and apply.
 7. Check each dashboard.
 
