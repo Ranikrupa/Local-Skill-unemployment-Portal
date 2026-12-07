@@ -113,3 +113,11 @@ PROJECT OBJECTIVE
 The main objective is to connect students and job seekers
 with local companies and training providers through a
 simple employment information platform.
+
+FUTURE ENHANCEMENTS
+
+1. Email notifications for application updates.
+2. Advanced skill-based opportunity search.
+3. Company verification system.
+4. Application status tracking.
+5. Improved mobile-friendly interface.
